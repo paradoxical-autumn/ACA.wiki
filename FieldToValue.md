@@ -1,9 +1,4 @@
-> [!WARNING]
-> 
-> This node is deprecated and is no longer updated. Use it at your own risk.<br/>
-> Deprecation reason: "You can just pass `IField` to a regular cast, you don't need anything special." ~ paradox19 (citation needed)
-
-`FieldToValue<T>` is a node provided for convenience, it converts an IField into type `T` or returns null if invalid. It is no different from a regular cast.
+`FieldToValue<T>` is a node that converts an IField into type `T` or returns null if invalid. It is provided as converting an `IField` to a value is not something that is normally possible in the base game.
 
 # Inputs
 ## `field` (IField)
