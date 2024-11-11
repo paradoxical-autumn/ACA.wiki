@@ -8,5 +8,6 @@ Here's some links to get you started.
 
 # Tutorials
 - [[Getting started]]
-- [[Writing to fields you've fetched|Writing To Fields]]
+- [[Writing to fields you've fetched (Values)|Writing To Value Fields]]
+- [[Writing to fields you've fetched (References/Objects)|Writing To Reference Fields]]
 - [[Converting IFields to references|Converting IFields To References]]
