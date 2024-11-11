@@ -4,9 +4,9 @@ We're just starting out but this serves as a hub for information related to the 
 Editing is currently restricted due to the risk of spamming.
 
 Here's some links to get you started.
-- [[List of ProtoFlux Nodes|ProtoFlux_Nodes]]
+- [[List of ProtoFlux Nodes|ProtoFlux Nodes]]
 
 # Tutorials
 - [[Getting started]]
-- [[Writing to fields you've fetched|Writing_To_Fields]]
+- [[Writing to fields you've fetched|Writing To Fields]]
 - [[Reference Fields & Ref Targets]]
