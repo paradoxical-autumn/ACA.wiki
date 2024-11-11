@@ -14,5 +14,5 @@ _(optional)_
 The index of the component on the slot, returns `NULL` if no component is found at that index.
 
 # Output
-## \* (T)
+## `*` (T)
 The found component on the slot, or `NULL` if no component was found (or attempting to access an invalid index)
