@@ -3,3 +3,6 @@ This browser is organised in the same way the nodes are arranged in game. The fi
 
 - [[Components|PFX_Components]]
 - [[Fields|PFX_Fields]]
+
+The following categories are **not** under `ACA` in the node browser. This is most likely due to an error in the categorisation of a node.
+- [[Slots|PFX_Slots]]
