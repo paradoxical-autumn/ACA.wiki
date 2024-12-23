@@ -1,14 +1,14 @@
 The ACAPermissions component is provided to restrict what component types users can access within a world. It is also used to complete cut off access to ACA if needed.
 
+>[!NOTE]
+>By default, worlds will not have this component attached and it will need to be manually created
+
 This permission handler will only affect nodes that return components. It does not affect nodes that grab the fields from blocked types. The main examples of nodes that are affect by this are:
 - `AddComponent` (will fail)
 - `RemoveComponent` (will fail)
 - `ComponentFromSlot` (will return null)
 
 While nodes like `FieldFromComponent` will continue to work fine. This behaviour may change within the future but is currently not a bug. If you believe a node that is currently unaffected by this hander should be affected, please open a feature request.
-
->[!NOTE]
->By default, worlds will not have this component attached and it will need to be manually created
 
 # Fields
 ## `is_ACA_Allowed` (bool)
