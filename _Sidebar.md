@@ -1,2 +1,3 @@
 - [[Home]]
+- [[List Of Components|Components]]
 - [[List Of ProtoFlux Nodes|ProtoFlux Nodes]]
