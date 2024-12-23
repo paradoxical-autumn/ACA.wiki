@@ -8,4 +8,6 @@
 
 ## `loopEnd` (Continuation)
 
+## `onBlocked` (Continuation)
+
 ## `component` (Component)
