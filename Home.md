@@ -5,6 +5,7 @@ Editing is currently restricted due to the risk of spamming.
 
 Here's some links to get you started.
 - [[List of ProtoFlux Nodes|ProtoFlux Nodes]]
+- [[List of Components|Components]]
 
 # Tutorials
 - [[Getting started]]
