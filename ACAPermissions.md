@@ -1,4 +1,4 @@
-The ACAPermissions component is provided to restrict what component types users can access within a world. It is also used to complete cut off access to ACA if needed.
+The ACAPermissions component is provided to restrict what component types users can access using ACA features. It is also used to completely disable the plugin for certain roles if needed.
 
 >[!NOTE]
 >By default, worlds will not have this component attached and it will need to be manually created
