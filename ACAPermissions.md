@@ -8,7 +8,7 @@ This permission handler will only affect nodes that return components. It does n
 - `RemoveComponent` (will fail)
 - `ComponentFromSlot` (will return null)
 
-While nodes like `FieldFromComponent` will continue to work fine. This behaviour may change within the future but is currently not a bug. If you believe a node that is currently unaffected by this hander should be affected, please open a feature request.
+While nodes like `FieldFromComponent` will continue to work fine. This behaviour may change within the future but is currently not a bug. If you believe a node that is currently unaffected by this hander should be affected, please open a security ticket.
 
 # Fields
 ## `is_ACA_Allowed` (bool)
